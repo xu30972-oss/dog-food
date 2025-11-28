@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <link rel="icon" type="image/png" href="./icon.png">
+  <link rel="apple-touch-icon" href="./icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icon.png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>狗狗食物查詢器</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>
+      <img src="https://cdn-icons-png.flaticon.com/512/620/620851.png" class="dog-icon" />
+      狗狗食物查詢小幫手
+    </h1>
+
+    <div class="form-box">
+      <label>狗狗體型：</label>
+      <select id="dogSize">
+        <option value="" disabled selected>請選擇小型犬 / 中型犬 / 大型犬</option>
+        <option value="small">小型犬（1–10kg）</option>
+        <option value="medium">中型犬（11–25kg）</option>
+        <option value="large">大型犬（26kg以上）</option>
+      </select>
+
+      <label>年齡：</label>
+      <input id="dogAge" type="number" min="0" placeholder="例如 5" />
+
+      <label>體重（選填）kg：</label>
+      <input id="dogWeight" type="number" min="0" placeholder="例如 8.8" />
+
+      <label>想查詢的食物：</label>
+      <input id="foodInput" type="text" placeholder="例如：橘子 / 紅蘿蔔" />
+
+      <button onclick="checkFood()">查詢食物</button>
+      <button onclick="checkAge()">查看年齡建議</button>
+    </div>
+
+    <div id="result" class="result-box"></div>
+
+    <p class="ref-title">📚 文獻與參考資料來源</p>
+    <ul class="ref-list">
+      <li>Royal Canin：狗狗年齡與人類換算</li>
+      <li>Hapet 狗狗健康與營養指南</li>
+      <li>FDA：Potentially Dangerous Items for Pets</li>
+      <li>ASPCA：Top Pet Toxins</li>
+      <li>Litomon：狗狗不能吃的食物</li>
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
